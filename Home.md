@@ -1,3 +1,7 @@
+## Play Store URL:
+
+[Play Store Listing](https://play.google.com/store/apps/details?id=com.shadowdragonsoftware.movement2contact)
+
 ## Movement to Contact rough development roadmap:
 
 ### v1.1 - September 2018
